@@ -1,0 +1,11 @@
+langchain
+langchain-chroma
+langchain-huggingface
+langchain-groq
+langchain-text-splitters
+chromadb
+tiktoken
+sentence-transformers
+gradio
+fpdf2
+matplotlib
